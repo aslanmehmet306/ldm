@@ -1,0 +1,14 @@
+{
+  "name": "ldm-message-parsing",
+  "displayName": "LDM Message Parsing",
+  "version": "1.0.0",
+  "description": "Field-observed knowledge for parsing IATA Type B LDM (Load Distribution Message) traffic: passenger weight-category variants, compartment designator styles, class arrays, the SI section, hard-wrapped lines, and the cross-field checks that catch a silently wrong parse. Independent notes, not affiliated with IATA.",
+  "author": {
+    "name": "Mehmet Aslan Küçük",
+    "url": "https://github.com/aslanmehmet306"
+  },
+  "homepage": "https://aslanmehmet306.github.io/ldm/",
+  "repository": "https://github.com/aslanmehmet306/ldm",
+  "license": "CC-BY-4.0",
+  "keywords": ["aviation", "airline", "ground-handling", "load-control", "iata", "type-b", "ldm", "message-parsing", "aodb"]
+}

@@ -207,7 +207,7 @@ def call(client, model, system, raw, max_retries=4):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cases", default="cases.jsonl")
-    ap.add_argument("--skill", default="../skills/ldm-message-parsing")
+    ap.add_argument("--skill", default="../plugins/ldm-message-parsing/skills/ldm-message-parsing")
     ap.add_argument("--model", default="claude-sonnet-4-6")
     ap.add_argument("--repeats", type=int, default=5)
     ap.add_argument("--workers", type=int, default=8)

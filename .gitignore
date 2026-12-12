@@ -4,3 +4,4 @@ cases.jsonl
 results.json
 .venv/
 .DS_Store
+.claude/

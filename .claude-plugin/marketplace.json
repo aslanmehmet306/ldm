@@ -1,0 +1,16 @@
+{
+  "name": "ldm-message-parsing",
+  "owner": {
+    "name": "Mehmet Aslan Küçük",
+    "url": "https://github.com/aslanmehmet306"
+  },
+  "description": "Independent, field-observed knowledge for parsing IATA Type B aviation messages, starting with the LDM (Load Distribution Message).",
+  "plugins": [
+    {
+      "name": "ldm-message-parsing",
+      "source": "./plugins/ldm-message-parsing",
+      "description": "Field-observed knowledge for parsing IATA Type B LDM (Load Distribution Message) traffic.",
+      "version": "1.0.0"
+    }
+  ]
+}
